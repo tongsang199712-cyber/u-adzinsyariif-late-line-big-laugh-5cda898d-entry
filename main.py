@@ -1,3 +1,4 @@
+# One-line entry: a late sleeper blames three unionised alarms.
 # main.py — make.fun entry for "Late Line, Big Laugh"
 # (competition slug: u-adzinsyariif-late-line-big-laugh-5cda898d)
 #
